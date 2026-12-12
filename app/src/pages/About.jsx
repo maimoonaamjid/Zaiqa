@@ -1,0 +1,5 @@
+import {tilt} from '../FoodCard'
+import {Tomato,Leaf,Chilli,Pizza,Burger,Floaters} from '../art'
+const T=[['Maimoona Amjid','065','maimoona','Head chef','App, Home, About',Burger,'#ff2d75'],['Danyal Ali','064','danyal','Menu maestro','Menu, Food cards',Pizza,'#ff7a2f'],['Muhammad Adil Zahid','069','adil','Checkout champion','Checkout',Tomato,'#a83bff'],['Kamil Khan','095','kamil','Recipe keeper','Recipes',Leaf,'#1fa971'],['Wajahat Hussain','068','wajahat','Delivery captain','Orders and tracking',Chilli,'#e5183f']]
+export default function About(){return <><section className="teamhead"><Floaters/><h1>Meet the kitchen crew</h1><p>Five BSE-5B students from COMSATS Abbottabad cooking up Zaiqa.</p></section>
+ <div className="crew">{T.map(([n,r,p,title,w,Icon,c])=><article className="chef" key={r} style={{'--c':c}} {...tilt}><div className="face"><img src={`/images/${p}.jpg`} alt={n}/><span className="badge">{Icon===Burger?<Burger/>:<Icon/>}</span></div><h3>{n}</h3><b>{title}</b><p>{w}<br/>FA24-BSE-{r}</p><a className="ghost" href={`mailto:fa24-bse-${r}@cuiatd.edu.pk`}>Email</a></article>)}</div></>}
