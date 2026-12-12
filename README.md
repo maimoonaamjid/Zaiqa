@@ -60,11 +60,7 @@ Ingredient checklist and method for every dish.
 
 <img src="screenshots/orders.png" alt="Order tracking" width="100%" />
 
-### Team
 
-<img src="screenshots/team.png" alt="Meet the kitchen crew" width="70%" />
-
----
 
 ## Features
 
